@@ -1,5 +1,11 @@
 # Taller de Observabilidad Básica de Microservicios con Spring Boot Actuator y Micrometer
 
+[![Observabilidad CI](https://github.com/josezambranol/observabilidad-microservicios-spring-boot/actions/workflows/ci.yml/badge.svg)](https://github.com/josezambranol/observabilidad-microservicios-spring-boot/actions/workflows/ci.yml)
+![Java 21](https://img.shields.io/badge/Java-21%20LTS-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot 3.5](https://img.shields.io/badge/Spring%20Boot-3.5.0-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Micrometer](https://img.shields.io/badge/Actuator-Micrometer-6DB33F?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-0b2d6b?style=flat-square)
+
 * **Asignatura:** ELECTIVA I
 * **Integrantes:**
   * **Carlos Mario Bechara Arias**
